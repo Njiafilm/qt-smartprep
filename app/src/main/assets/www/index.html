@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QT SmartPrep — Mwongozo wa Mada, Mbinu za Kujibu & Maswali Yanayojirudia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="badge">NECTA QT • Offline-Ready / Tayari Offline</span>
+        <h1>QT SmartPrep</h1>
+        <p class="subtitle">Mada Muhimu, Mbinu za Kujibu & Maswali Yanayojirudia Kila Mwaka<br/>Key Topics, Answering Techniques & Yearly Recurring Questions</p>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Tafuta / Search: mada, neno elekezi, swali..." />
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs-bar">
+    <div class="container tabs">
+      <button class="tab-btn active" data-tab="topics">1. Mada / Topics</button>
+      <button class="tab-btn" data-tab="techniques">2. Namna ya Kujibu / How to Answer</button>
+      <button class="tab-btn" data-tab="recurring">3. Yanayojirudia / Must-Know</button>
+      <button class="tab-btn" data-tab="quiz">4. Mazoezi / Quiz</button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <div class="filter-bar" id="subjectFilterBar">
+      <label for="subjectSelect">Chagua Somo / Choose Subject:</label>
+      <select id="subjectSelect">
+        <option value="ALL">Masomo Yote / All Subjects</option>
+      </select>
+    </div>
+
+    <!-- TAB 1: TOPICS -->
+    <section id="tab-topics" class="tab-panel active">
+      <div id="topicsContainer" class="cards-grid"></div>
+    </section>
+
+    <!-- TAB 2: ANSWERING TECHNIQUES -->
+    <section id="tab-techniques" class="tab-panel">
+      <div class="info-banner">
+        <h2>Mwongozo wa Maneno Elekezi & Mgawanyo wa Alama<br/><small>Command Words Guide & Mark Allocation</small></h2>
+        <p>Watainiwa wengi wa QT hupoteza alama si kwa kukosa maarifa, bali kwa kutokuelewa swali linataka nini. Zingatia kanuni hizi:</p>
+        <p class="en">Many QT candidates lose marks not for lack of knowledge, but for not understanding what the question asks. Follow these rules:</p>
+      </div>
+      <div id="techniquesContainer" class="cards-grid"></div>
+    </section>
+
+    <!-- TAB 3: RECURRING QUESTIONS -->
+    <section id="tab-recurring" class="tab-panel">
+      <div class="info-banner highlight">
+        <h2>Maswali Muhimu Yanayojirudia Mara kwa Mara<br/><small>High-Frequency QT Questions</small></h2>
+        <p>Haya ni maeneo na maswali ambayo hujitokeza karibu katika kila mtihani wa QT. Bofya swali kuona mwongozo kamili wa jibu na alama zake.</p>
+        <p class="en">These are areas and questions that appear in almost every QT exam. Tap a question to see the full answer guide and its marks.</p>
+      </div>
+      <div id="recurringContainer" class="accordion-list"></div>
+    </section>
+
+    <!-- TAB 4: QUICK QUIZ -->
+    <section id="tab-quiz" class="tab-panel">
+      <div class="quiz-box" id="quizContainer"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>QT SmartPrep v1.0 — Mfumo Mwepesi wa Maandalizi ya Mtihani wa Qualifying Test (QT). Inafanya kazi hata bila intaneti (Offline).</p>
+      <p>A lightweight preparation system for the Qualifying Test (QT). Works even without internet (Offline).</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
