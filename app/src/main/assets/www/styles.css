@@ -312,3 +312,27 @@ body {
 .en::before { content: "EN: "; font-weight: 700; font-style: normal; }
 .sw::before { content: "SW: "; font-weight: 700; color: var(--primary); }
 .accordion-header .sw, .accordion-header .en { font-weight: 600; }
+
+/* ---- v2.0 additions ---- */
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:56px;height:56px;border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.level-switch{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.level-btn{border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;padding:7px 14px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.85rem}
+.level-btn.active{background:#fff;color:var(--primary-dark);border-color:#fff}
+.tabs{overflow-x:auto;flex-wrap:nowrap}
+.tab-btn{white-space:nowrap}
+.sw-en-note{color:var(--muted);font-size:.8rem}
+.tool-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.tool-row label{display:flex;flex-direction:column;font-size:.8rem;font-weight:600;flex:1 1 110px}
+.tool-row input,.tool-row select,#solverType,#askInput,#examCount{padding:9px;border:1px solid var(--border);border-radius:8px;font-size:1rem;width:100%;margin-top:3px;background:#fff}
+.steps{margin:10px 0 0 18px}
+.steps li{margin-bottom:6px}
+.result-box{background:#ecfdf5;border:1px solid #86efac;border-radius:10px;padding:12px;margin-top:10px;font-weight:700}
+.timer{position:sticky;top:0;background:var(--primary-dark);color:#fff;padding:8px 14px;border-radius:10px;font-weight:700;display:flex;justify-content:space-between;z-index:5;margin-bottom:10px}
+.grade{font-size:2.4rem;font-weight:800;color:var(--primary)}
+.review-item{border-bottom:1px solid var(--border);padding:8px 0;font-size:.92rem}
+.ok{color:var(--success);font-weight:700}.bad{color:var(--danger);font-weight:700}
+.match{border-left:4px solid var(--accent);padding:6px 10px;margin:8px 0;background:#fff7ed;border-radius:6px}
+.stats-row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.stat{flex:1 1 90px;background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:var(--primary)}

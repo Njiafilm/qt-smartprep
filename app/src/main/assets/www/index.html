@@ -4,15 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>QT SmartPrep — Mwongozo wa Mada, Mbinu za Kujibu & Maswali Yanayojirudia</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <div>
-        <span class="badge">NECTA QT • Offline-Ready / Tayari Offline</span>
-        <h1>QT SmartPrep</h1>
-        <p class="subtitle">Mada Muhimu, Mbinu za Kujibu & Maswali Yanayojirudia Kila Mwaka<br/>Key Topics, Answering Techniques & Yearly Recurring Questions</p>
+      <div class="brand">
+        <img src="logo.svg" alt="SmartPrep logo" />
+        <div>
+          <span class="badge">NECTA • Offline-Ready / Tayari Offline</span>
+          <h1>SmartPrep TZ</h1>
+          <p class="subtitle" id="subtitle">Mada Muhimu, Mbinu za Kujibu & Maswali Yanayojirudia Kila Mwaka</p>
+          <div class="level-switch">
+            <button class="level-btn active" data-level="qt">QT</button>
+            <button class="level-btn" data-level="f4">Kidato cha Nne / Form Four</button>
+          </div>
+        </div>
       </div>
       <div class="search-box">
         <input type="text" id="searchInput" placeholder="Tafuta / Search: mada, neno elekezi, swali..." />
@@ -26,6 +34,8 @@
       <button class="tab-btn" data-tab="techniques">2. Namna ya Kujibu / How to Answer</button>
       <button class="tab-btn" data-tab="recurring">3. Yanayojirudia / Must-Know</button>
       <button class="tab-btn" data-tab="quiz">4. Mazoezi / Quiz</button>
+      <button class="tab-btn" data-tab="exam">5. Mtihani / Mock Exam</button>
+      <button class="tab-btn" data-tab="solver">6. AI Solver</button>
     </div>
   </nav>
 
@@ -62,6 +72,30 @@
       <div id="recurringContainer" class="accordion-list"></div>
     </section>
 
+    <!-- TAB 5: MOCK EXAM -->
+    <section id="tab-exam" class="tab-panel">
+      <div class="quiz-box" id="examContainer"></div>
+    </section>
+
+    <!-- TAB 6: SOLVER -->
+    <section id="tab-solver" class="tab-panel">
+      <div class="card">
+        <span class="card-tag">AI Solver — Hesabu / Calculations (Offline)</span>
+        <h3>Tatua swali la hesabu hatua kwa hatua / Solve step by step</h3>
+        <select id="solverType"></select>
+        <div class="tool-row" id="solverFields"></div>
+        <button class="btn-primary" id="solverBtn">Tatua / Solve</button>
+        <div id="solverOut"></div>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <span class="card-tag">Tafuta Jibu / Answer Finder</span>
+        <h3>Andika swali au neno kuu / Type a question or keyword</h3>
+        <input id="askInput" type="text" placeholder="mfano: causes of Maji Maji, osmosis, insurance principles" />
+        <button class="btn-primary" id="askBtn" style="margin-top:8px">Tafuta / Find</button>
+        <div id="askOut"></div>
+      </div>
+    </section>
+
     <!-- TAB 4: QUICK QUIZ -->
     <section id="tab-quiz" class="tab-panel">
       <div class="quiz-box" id="quizContainer"></div>
@@ -70,12 +104,13 @@
 
   <footer class="footer">
     <div class="container">
-      <p>QT SmartPrep v1.0 — Mfumo Mwepesi wa Maandalizi ya Mtihani wa Qualifying Test (QT). Inafanya kazi hata bila intaneti (Offline).</p>
-      <p>A lightweight preparation system for the Qualifying Test (QT). Works even without internet (Offline).</p>
+      <p>SmartPrep TZ v2.0 — Maandalizi ya Mtihani wa QT na Kidato cha Nne (CSEE). Inafanya kazi hata bila intaneti (Offline).</p>
+      <p>Preparation for the QT and Form Four (CSEE) exams. Works fully offline.</p>
     </div>
   </footer>
 
   <script src="data.js"></script>
+  <script src="data_f4.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
